@@ -1,1 +1,3 @@
 this file views student details
+available students:
+name=aswanth
